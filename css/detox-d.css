@@ -1,0 +1,801 @@
+/* DopaBrain Digital Detox Timer — Option D ("마음 산책") Native Layout
+ * Mirrors root-domain, portal-d, and hsp-d visual language:
+ * #FBFAF5 warm cream, #FFFFFF crisp cards, #242039 deep ink, #5C586A muted,
+ * #6242AD purple CTA, #D6EEE2 signature mint / #E8E2F7 lavender / #FFE1D3 peach.
+ */
+
+:root {
+    --d-bg: #FBFAF5;
+    --d-surface: #FFFFFF;
+    --d-surface-soft: #F6F4EC;
+    --d-ink: #242039;
+    --d-ink-muted: #5C586A;
+    --d-accent: #6242AD;
+    --d-accent-hover: #503496;
+    --d-accent-soft: #EFEAF9;
+    --d-divider: #DBDAD2;
+    --d-border: #E8E5DC;
+    --d-lavender: #E8E2F7;
+    --d-mint: #D6EEE2;
+    --d-mint-ink: #184F3B;
+    --d-peach: #FFE1D3;
+    --d-radius-card: 24px;
+    --d-radius-pill: 9999px;
+    --d-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+    --bg: #FBFAF5;
+    --surface: #FFFFFF;
+    --text: #242039;
+    --text-muted: #5C586A;
+    --primary: #6242AD;
+    --primary-light: #7B5CC4;
+    --primary-dark: #503496;
+}
+
+[data-theme="dark"] {
+    --d-bg: #151221;
+    --d-surface: #1F1B30;
+    --d-surface-soft: #28233C;
+    --d-ink: #F4F2FA;
+    --d-ink-muted: #B6B1C9;
+    --d-accent: #9C82E8;
+    --d-accent-hover: #B29BF2;
+    --d-accent-soft: #2D2647;
+    --d-divider: #352F4D;
+    --d-border: #352F4D;
+    --d-lavender: #2C2545;
+    --d-mint: #1D332D;
+    --d-mint-ink: #A7F3D0;
+    --d-peach: #3B2725;
+
+    --bg: #151221;
+    --surface: #1F1B30;
+    --text: #F4F2FA;
+    --text-muted: #B6B1C9;
+    --primary: #9C82E8;
+}
+
+html,
+body {
+    background: var(--d-bg) !important;
+    color: var(--d-ink) !important;
+    font-family: 'Noto Sans KR', 'Outfit', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+    display: none !important;
+}
+
+:lang(ko) h1,
+:lang(ko) h2,
+:lang(ko) h3,
+:lang(ko) p,
+:lang(ko) strong,
+:lang(ko) span {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+/* Override narrow 480px app-container into airy Option D shell */
+.app-container {
+    max-width: 1120px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 clamp(20px, 5vw, 48px) !important;
+    overflow-x: clip !important;
+}
+
+/* ===== SHARED HEADER (Matches Main Home, Portal, HSP) ===== */
+.detox-site-header {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 !important;
+    text-align: left !important;
+}
+
+.detox-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 44px;
+    min-height: 44px;
+    color: var(--d-ink) !important;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.detox-brand-logo {
+    width: 34px;
+    height: 34px;
+    display: block;
+}
+
+.detox-brand-name {
+    font-family: 'Outfit', 'Noto Sans KR', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    color: var(--d-ink);
+}
+
+.detox-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.detox-all-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 6px 4px;
+    color: var(--d-ink) !important;
+    font-size: 14.5px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.detox-all-link:hover {
+    color: var(--d-accent) !important;
+}
+
+.detox-site-header .language-selector {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    z-index: 200;
+}
+
+.detox-site-header .lang-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    border-radius: 50% !important;
+    border: 1px solid var(--d-divider) !important;
+    background: var(--d-surface) !important;
+    color: var(--d-ink) !important;
+    box-shadow: none !important;
+    cursor: pointer;
+}
+
+.detox-site-header .lang-menu {
+    position: absolute !important;
+    top: calc(100% + 8px) !important;
+    right: 0 !important;
+    background: var(--d-surface) !important;
+    border: 1px solid var(--d-divider) !important;
+    border-radius: 16px !important;
+    padding: 8px !important;
+    min-width: 180px !important;
+    box-shadow: 0 16px 36px rgba(36, 32, 57, 0.14) !important;
+    z-index: 300;
+}
+
+.detox-site-header .lang-option {
+    min-height: 44px;
+    border-radius: 10px !important;
+    color: var(--d-ink) !important;
+    background: transparent !important;
+}
+
+.detox-site-header .lang-option:hover {
+    background: var(--d-accent-soft) !important;
+}
+
+.detox-site-header .theme-toggle {
+    position: static !important;
+    top: auto !important;
+    right: auto !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    border-radius: 50% !important;
+    border: 1px solid var(--d-divider) !important;
+    background: var(--d-surface) !important;
+    color: var(--d-ink) !important;
+    font-size: 16px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: none !important;
+    cursor: pointer;
+}
+
+/* ===== SETUP SCREEN (2-Column Mint Sanctuary) ===== */
+#setup-screen.screen.active {
+    display: block !important;
+    padding: 16px 0 36px !important;
+}
+
+.detox-setup-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 36px;
+}
+
+.detox-setup-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.detox-hero-copy {
+    text-align: left;
+}
+
+.detox-hero-copy .hero-badge {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px !important;
+    border-radius: var(--d-radius-pill) !important;
+    background: var(--d-mint) !important;
+    color: var(--d-mint-ink) !important;
+    border: none !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    margin: 0 0 14px !important;
+}
+
+.detox-title {
+    font-size: clamp(30px, 3.2vw, 44px) !important;
+    font-weight: 800 !important;
+    line-height: 1.26 !important;
+    letter-spacing: -0.025em !important;
+    color: var(--d-ink) !important;
+    background: none !important;
+    -webkit-text-fill-color: currentColor !important;
+    margin: 0 0 10px !important;
+}
+
+.detox-subtitle {
+    font-size: 16.5px !important;
+    line-height: 1.55 !important;
+    color: var(--d-ink-muted) !important;
+    margin: 0 !important;
+}
+
+/* Mint Storybook Cloud Stage */
+.detox-mint-stage {
+    background: var(--d-mint);
+    border-radius: 28px;
+    padding: 28px 24px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    position: relative;
+    overflow: hidden;
+}
+
+.detox-stage-scene {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 16 / 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detox-stage-backdrop {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.detox-stage-char {
+    position: relative;
+    z-index: 2;
+    width: 150px;
+    height: 138px;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 18px rgba(36, 32, 57, 0.08));
+}
+
+.detox-mint-stage .motivation-card,
+html[data-dopabrain-theme="d"] .detox-mint-stage .motivation-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.86) !important;
+    border: none !important;
+    border-radius: 16px !important;
+    padding: 12px 18px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+}
+
+[data-theme="dark"] .detox-mint-stage .motivation-card {
+    background: rgba(31, 27, 48, 0.86) !important;
+}
+
+.detox-mint-stage .motivation-card::before,
+.detox-mint-stage .motivation-card::after {
+    display: none !important;
+}
+
+.detox-mint-stage #motivation-text {
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    color: var(--d-ink) !important;
+    margin: 0 !important;
+    line-height: 1.5;
+}
+
+/* Right Column Control Card */
+.detox-control-card {
+    background: var(--d-surface);
+    border: 1px solid var(--d-border);
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 0 10px 28px rgba(36, 32, 57, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detox-control-card .time-selector {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.detox-control-card .time-selector-header {
+    text-align: left !important;
+    margin-bottom: 16px !important;
+}
+
+.detox-control-card .time-selector-header h2 {
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    color: var(--d-ink) !important;
+    margin: 0 0 4px !important;
+}
+
+.detox-control-card .time-hint {
+    font-size: 14px !important;
+    color: var(--d-ink-muted) !important;
+}
+
+.detox-control-card .time-buttons {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    margin-bottom: 14px !important;
+}
+
+.detox-control-card .time-btn {
+    min-height: 54px !important;
+    padding: 12px 8px !important;
+    border-radius: 16px !important;
+    background: var(--d-bg) !important;
+    border: 1.5px solid var(--d-border) !important;
+    color: var(--d-ink) !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    box-shadow: none !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.detox-control-card .time-btn:hover {
+    border-color: var(--d-accent) !important;
+    background: var(--d-accent-soft) !important;
+    transform: none !important;
+}
+
+.detox-control-card .time-btn.selected {
+    background: var(--d-accent-soft) !important;
+    border: 2px solid var(--d-accent) !important;
+    color: var(--d-accent) !important;
+    box-shadow: none !important;
+}
+
+.detox-control-card .custom-time {
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+.detox-control-card #custom-minutes {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    min-height: 48px !important;
+    padding: 12px 16px !important;
+    border-radius: 14px !important;
+    background: var(--d-bg) !important;
+    border: 1.5px solid var(--d-border) !important;
+    color: var(--d-ink) !important;
+    font-size: 15px !important;
+}
+
+.detox-control-card #custom-minutes:focus {
+    border-color: var(--d-accent) !important;
+    outline: none !important;
+}
+
+.detox-control-card #start-btn.primary-btn {
+    width: 100% !important;
+    min-height: 56px !important;
+    padding: 15px 28px !important;
+    border-radius: 28px !important;
+    background: var(--d-accent) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    box-shadow: 0 10px 24px rgba(98, 66, 173, 0.24) !important;
+    margin: 0 !important;
+}
+
+.detox-control-card #start-btn.primary-btn:hover {
+    background: var(--d-accent-hover) !important;
+    transform: translateY(-2px);
+}
+
+/* Compact Stats Strip */
+.stats-preview,
+html[data-dopabrain-theme="d"] .stats-preview {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    background: var(--d-surface) !important;
+    border: 1px solid var(--d-border) !important;
+    border-radius: 20px !important;
+    padding: 16px 12px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+}
+
+.stats-preview .stat-value {
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    color: var(--d-accent) !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.stats-preview .stat-label {
+    font-size: 12.5px !important;
+    color: var(--d-ink-muted) !important;
+}
+
+.weekly-heatmap {
+    background: var(--d-surface) !important;
+    border: 1px solid var(--d-border) !important;
+    border-radius: 20px !important;
+    padding: 16px !important;
+    margin: 0 !important;
+}
+
+/* ===== RUNNING / PAUSED TIMER SCREEN (Calm Centered Focus Card) ===== */
+#timer-screen.screen.active {
+    display: block !important;
+    max-width: 580px !important;
+    margin: 8px auto 36px !important;
+    padding: 0 !important;
+}
+
+.detox-running-card {
+    background: var(--d-surface);
+    border: 1px solid var(--d-border);
+    border-radius: 32px;
+    padding: 28px 26px 30px;
+    box-shadow: 0 12px 32px rgba(36, 32, 57, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.detox-running-banner {
+    width: 100%;
+    background: var(--d-mint);
+    border-radius: 20px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.detox-running-banner img {
+    width: 50px;
+    height: 46px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.detox-running-banner .timer-message {
+    margin: 0 !important;
+    text-align: left !important;
+    font-size: 14.5px !important;
+    font-weight: 700 !important;
+    color: var(--d-ink) !important;
+}
+
+.timer-display {
+    margin: 4px 0 !important;
+}
+
+.timer-ring {
+    width: 260px !important;
+    height: 260px !important;
+}
+
+.progress-ring {
+    width: 260px !important;
+    height: 260px !important;
+}
+
+.progress-ring-bg {
+    stroke: var(--d-lavender) !important;
+}
+
+.progress-ring-circle {
+    filter: none !important;
+}
+
+.timer-text {
+    font-size: 3.6rem !important;
+    font-weight: 800 !important;
+    color: var(--d-ink) !important;
+    font-variant-numeric: tabular-nums !important;
+    letter-spacing: -0.03em !important;
+}
+
+.breathing-guide {
+    margin: 0 !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.breath-circle {
+    width: 56px !important;
+    height: 56px !important;
+    margin: 0 !important;
+    background: radial-gradient(circle, rgba(152, 228, 187, 0.7) 0%, rgba(214, 238, 226, 0.25) 60%, transparent 100%) !important;
+    box-shadow: none !important;
+}
+
+.breath-text {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: var(--d-ink-muted) !important;
+    margin: 0 !important;
+}
+
+.timer-recommendation {
+    width: 100% !important;
+    margin: 0 !important;
+    animation: none !important;
+}
+
+.timer-recommendation .rec-link,
+html[data-dopabrain-theme="d"] .timer-recommendation .rec-link {
+    width: 100%;
+    background: var(--d-bg) !important;
+    border: 1px solid var(--d-border) !important;
+    border-radius: 16px !important;
+    color: var(--d-ink) !important;
+    padding: 13px 16px !important;
+    min-height: 48px !important;
+    box-shadow: none !important;
+}
+
+.timer-buttons {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    margin: 0 !important;
+}
+
+#pause-btn.pause-btn {
+    min-height: 52px !important;
+    border-radius: 26px !important;
+    background: var(--d-accent-soft) !important;
+    border: 1.5px solid var(--d-accent) !important;
+    color: var(--d-accent) !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+}
+
+#give-up-btn.secondary-btn {
+    min-height: 52px !important;
+    border-radius: 26px !important;
+    background: var(--d-surface) !important;
+    border: 1.5px solid var(--d-divider) !important;
+    color: var(--d-ink) !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+}
+
+/* ===== COMPLETE SCREEN (Mint Celebration Card) ===== */
+#complete-screen.screen.active {
+    display: block !important;
+    max-width: 580px !important;
+    margin: 8px auto 36px !important;
+    padding: 0 !important;
+}
+
+.detox-complete-card {
+    background: var(--d-surface);
+    border: 1px solid var(--d-border);
+    border-radius: 32px;
+    padding: 32px 26px;
+    box-shadow: 0 12px 32px rgba(36, 32, 57, 0.06);
+    text-align: center;
+}
+
+.complete-icon {
+    font-size: 3.4rem !important;
+    margin-bottom: 12px !important;
+}
+
+.complete-content h2 {
+    font-size: 26px !important;
+    font-weight: 800 !important;
+    color: var(--d-ink) !important;
+    letter-spacing: -0.02em !important;
+    margin-bottom: 8px !important;
+}
+
+.complete-content p {
+    color: var(--d-ink-muted) !important;
+    margin-bottom: 22px !important;
+}
+
+.session-result {
+    background: var(--d-mint) !important;
+    border: none !important;
+    border-radius: 20px !important;
+    padding: 18px !important;
+    margin-bottom: 22px !important;
+}
+
+.session-result .result-value {
+    color: var(--d-ink) !important;
+    font-weight: 800 !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.session-result .result-label {
+    color: var(--d-mint-ink) !important;
+    font-weight: 700 !important;
+}
+
+#restart-btn.primary-btn {
+    width: 100% !important;
+    min-height: 54px !important;
+    border-radius: 28px !important;
+    background: var(--d-accent) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    margin-bottom: 14px !important;
+}
+
+/* ===== BELOW-FOLD EDITORIAL & RELATED ===== */
+#about-section.about-section {
+    max-width: 100% !important;
+    margin: 24px 0 0 !important;
+    padding: 0 !important;
+}
+
+#about-section details {
+    background: var(--d-surface) !important;
+    border: 1px solid var(--d-border) !important;
+    border-radius: var(--d-radius-card) !important;
+}
+
+#about-section summary {
+    color: var(--d-ink) !important;
+    padding: 18px 24px !important;
+}
+
+/* Harmonize Viral Challenge Bar (.db-vc-dock) in Complete Screen */
+html[data-dopabrain-theme="d"] .db-vc-dock {
+    background: var(--d-lavender) !important;
+    border: 1px solid var(--d-border) !important;
+    border-radius: 20px !important;
+    color: var(--d-ink) !important;
+    box-shadow: none !important;
+}
+
+html[data-dopabrain-theme="d"] .db-vc-kicker {
+    color: var(--d-accent) !important;
+}
+
+html[data-dopabrain-theme="d"] .db-vc-title {
+    color: var(--d-ink) !important;
+}
+
+html[data-dopabrain-theme="d"] .db-vc-btn {
+    background: var(--d-surface) !important;
+    border: 1px solid var(--d-divider) !important;
+    border-radius: 9999px !important;
+    color: var(--d-ink) !important;
+}
+
+html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
+    background: var(--d-accent) !important;
+    border-color: var(--d-accent) !important;
+    color: #FFFFFF !important;
+}
+
+/* ===== MOBILE (390px) ===== */
+@media (max-width: 860px) {
+    .detox-site-header {
+        min-height: 68px;
+    }
+
+    .detox-brand-name {
+        font-size: 20px;
+    }
+
+    .detox-setup-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .detox-hero-copy {
+        text-align: center;
+    }
+
+    .detox-mint-stage {
+        padding: 20px 18px 18px;
+    }
+
+    .detox-stage-char {
+        width: 120px;
+        height: 110px;
+    }
+
+    .detox-control-card {
+        padding: 20px 18px;
+        border-radius: 24px;
+    }
+
+    .detox-running-card,
+    .detox-complete-card {
+        padding: 22px 18px;
+        border-radius: 24px;
+    }
+
+    .timer-ring,
+    .progress-ring {
+        width: 220px !important;
+        height: 220px !important;
+    }
+
+    .timer-text {
+        font-size: 3rem !important;
+    }
+
+    .timer-buttons {
+        grid-template-columns: 1fr !important;
+    }
+}

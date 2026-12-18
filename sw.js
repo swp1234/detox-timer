@@ -1,9 +1,10 @@
 // 디지털 디톡스 타이머 - Service Worker
-const CACHE_NAME = 'detox-timer-v4-storycard-bridge225-pngld-viral1';
+const CACHE_NAME = 'detox-timer-v5-option-d';
 const urlsToCache = [
     './',
     './index.html',
     './css/style.css',
+    './css/detox-d.css',
     './js/app.js',
     './js/i18n.js',
     './manifest.json',
