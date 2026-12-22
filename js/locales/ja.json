@@ -5,7 +5,7 @@
   },
   "app": {
     "description": "スマートフォンの使用を減らし、集中力を高めてください。",
-    "loading": "Loading...",
+    "loading": "読み込み中...",
     "title": "デジタルデトックスタイマー",
     "heroBadge": "⏱️ 集中力アップ"
   },
@@ -32,8 +32,8 @@
     "title": "🧘 デジタルデトックス"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "毎日の小さな一歩が大きな変化を生みます",
+    "title": "スマホがなくても、あなたは十分"
   },
   "history": {
     "badgeNames": {
@@ -66,7 +66,7 @@
       "totalSessions": "総セッション数",
       "totalTime": "総デトックス時間"
     },
-    "timeHint": "Start with 5 minutes if you're new",
+    "timeHint": "初めての方は5分から始めてみましょう",
     "viewHistoryBtn": "📊 履歴を表示"
   },
   "time": {
