@@ -103,11 +103,13 @@ class I18n {
             }
         });
 
-        document.title = this.t('app.title');
+        // meta.*가 없는 언어는 기존처럼 app.* 문구를 쓴다.
+        const pick = (key, fallback) => { const v = this.t(key); return v && v !== key ? v : this.t(fallback); };
+        document.title = pick('meta.title', 'app.title');
 
         const metaDesc = document.querySelector('meta[name="description"]');
         if (metaDesc) {
-            metaDesc.content = this.t('app.description');
+            metaDesc.content = pick('meta.description', 'app.description');
         }
     }
 
