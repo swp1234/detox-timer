@@ -87,6 +87,7 @@
     "giveUpBtn": "😢 諦める",
     "message": "集中できています！頑張ってください。",
     "pauseBtn": "⏸ 一時停止",
+    "resumeBtn": "▶ 再開",
     "whiteNoiseLink": "ホワイトノイズを聴く"
   },
   "motivation": {

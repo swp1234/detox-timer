@@ -87,6 +87,7 @@
     "giveUpBtn": "😢 Abandonner",
     "message": "Tu te concentres! Tu fais du bon travail.",
     "pauseBtn": "⏸ Pause",
+    "resumeBtn": "▶ Reprendre",
     "whiteNoiseLink": "Écouter bruit blanc"
   },
   "motivation": {

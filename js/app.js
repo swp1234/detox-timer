@@ -282,7 +282,10 @@ class DetoxTimer {
         const pauseBtn = document.getElementById('pause-btn');
         if (pauseBtn) {
             pauseBtn.style.display = 'block';
-            pauseBtn.addEventListener('click', () => this.pauseTimer());
+            pauseBtn.innerHTML = '<span data-i18n="timer.pauseBtn"></span>';
+            pauseBtn.firstChild.textContent = this.timerLabel('pauseBtn', '⏸ Pause');
+            // One handler for both states: stacked listeners made the second pause resume at once.
+            pauseBtn.onclick = () => (this.isRunning ? this.pauseTimer() : this.resumeTimer());
         }
 
         // 타이머 시작
@@ -295,6 +298,12 @@ class DetoxTimer {
         this.breathInterval = setInterval(() => this.updateBreathGuide(), 4000);
     }
 
+    timerLabel(key, fallback) {
+        const path = 'timer.' + key;
+        const value = typeof i18n !== 'undefined' ? i18n.t(path) : '';
+        return value && value !== path ? value : fallback;
+    }
+
     pauseTimer() {
         if (!this.isRunning) return;
 
@@ -303,8 +312,8 @@ class DetoxTimer {
 
         const pauseBtn = document.getElementById('pause-btn');
         if (pauseBtn) {
-            pauseBtn.textContent = '▶ 계속하기';
-            pauseBtn.addEventListener('click', () => this.resumeTimer());
+            pauseBtn.innerHTML = '<span data-i18n="timer.resumeBtn"></span>';
+            pauseBtn.firstChild.textContent = this.timerLabel('resumeBtn', '▶ Resume');
         }
     }
 
@@ -314,9 +323,8 @@ class DetoxTimer {
         this.isRunning = true;
         const pauseBtn = document.getElementById('pause-btn');
         if (pauseBtn) {
-            pauseBtn.innerHTML = '<span data-i18n="timer.pauseBtn">⏸ 일시정지</span>';
-            pauseBtn.removeEventListener('click', () => this.resumeTimer());
-            pauseBtn.addEventListener('click', () => this.pauseTimer());
+            pauseBtn.innerHTML = '<span data-i18n="timer.pauseBtn"></span>';
+            pauseBtn.firstChild.textContent = this.timerLabel('pauseBtn', '⏸ Pause');
         }
 
         // 타이머 재개
