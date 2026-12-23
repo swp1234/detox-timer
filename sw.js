@@ -1,5 +1,5 @@
 // 디지털 디톡스 타이머 - Service Worker
-const CACHE_NAME = 'detox-timer-v7-option-d';
+const CACHE_NAME = 'detox-timer-v8-option-d';
 const urlsToCache = [
     './',
     './index.html',

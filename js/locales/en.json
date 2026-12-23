@@ -161,8 +161,8 @@
     "faq2A": "Short 5-to-15 minute micro-breaks alleviate eye strain and refresh working memory. Longer 30-to-60 minute intervals align with biological ultradian cycles, providing deep restorative breaks that support sustainable focus and flow states.",
     "faq3Q": "Are my detox session times or records stored externally?",
     "faq3A": "Never. All timer countdowns, streaks, and session analytics are processed 100% locally within your device browser via localStorage. No personal logs or telemetry are transmitted to external servers.",
-    "reviewDate": "Editorial Review: November 2026",
-    "reviewTeam": "DopaBrain Digital Wellbeing Series"
+    "reviewDate": "Last updated: December 2026",
+    "reviewTeam": "DopaBrain editorial"
   },
   "nav": {
     "back": "DopaBrain Home",
