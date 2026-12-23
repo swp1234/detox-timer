@@ -66,8 +66,9 @@
       "totalSessions": "Total de Sesiones",
       "totalTime": "Tiempo Total de Desintoxicación"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Ver Historial"
+    "timeHint": "Si es tu primera vez, empieza con 5 minutos",
+    "viewHistoryBtn": "📊 Ver Historial",
+    "weekTitle": "Actividad de esta semana"
   },
   "time": {
     "10min": "10 min",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain Bienestar Digital"
   },
   "nav": {
-    "back": "Inicio de DopaBrain"
+    "back": "Inicio de DopaBrain",
+    "allTools": "Ver todo ↗"
   },
   "curated": {
     "title": "Libros recomendados de descanso digital y enfoque",

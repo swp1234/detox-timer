@@ -24,7 +24,8 @@
       "totalSessions": "총 세션",
       "successRate": "성공률",
       "totalTime": "총 디톡스"
-    }
+    },
+    "weekTitle": "이번 주 활동"
   },
   "timer": {
     "message": "집중하고 있어요! 잘하고 있습니다.",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain 디지털 웰빙 시리즈"
   },
   "nav": {
-    "back": "DopaBrain 홈"
+    "back": "DopaBrain 홈",
+    "allTools": "전체 도구 ↗"
   },
   "curated": {
     "title": "디지털 디톡스 & 집중력 추천 도서",

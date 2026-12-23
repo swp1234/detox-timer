@@ -67,7 +67,8 @@
       "totalTime": "Total Detox"
     },
     "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 View History"
+    "viewHistoryBtn": "📊 View History",
+    "weekTitle": "This week's activity"
   },
   "time": {
     "10min": "10 min",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain Digital Wellbeing Series"
   },
   "nav": {
-    "back": "DopaBrain Home"
+    "back": "DopaBrain Home",
+    "allTools": "All tools ↗"
   },
   "curated": {
     "title": "Recommended Focus & Digital Wellbeing Books",

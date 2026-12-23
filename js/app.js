@@ -201,6 +201,8 @@ class DetoxTimer {
                 await i18n.setLanguage(lang);
                 // 언어 변경 후 메시지 배열도 리로드
                 this.loadI18nMessages();
+                this.updateStats();
+                this.renderWeeklyHeatmap();
                 this.preserveLanguageLinks();
                 if (document.getElementById('complete-screen')?.classList.contains('active')) {
                     this.renderCuratedResources(this.lastSuccess);
@@ -800,8 +802,8 @@ class DetoxTimer {
         document.getElementById('success-rate').textContent = `${successRate}%`;
         
         const totalTime = this.stats.totalMinutes >= 60 
-            ? `${Math.floor(this.stats.totalMinutes / 60)}시간` 
-            : `${this.stats.totalMinutes}분`;
+            ? this.formatDuration(Math.floor(this.stats.totalMinutes / 60) * 60)
+            : this.formatDuration(this.stats.totalMinutes);
         document.getElementById('total-time').textContent = totalTime;
     }
     
@@ -966,14 +968,23 @@ class DetoxTimer {
         }
     }
 
+    // 언어별 시간 표기 (예: 1시간 20분 / 1 hr 20 min)
+    formatDuration(minutes) {
+        const lang = i18n.getCurrentLanguage();
+        const unit = (value, name) => new Intl.NumberFormat(lang, { style: 'unit', unit: name, unitDisplay: 'short' }).format(value);
+        const hours = Math.floor(minutes / 60);
+        const rest = minutes % 60;
+        if (!hours) return unit(rest, 'minute');
+        return rest ? `${unit(hours, 'hour')} ${unit(rest, 'minute')}` : unit(hours, 'hour');
+    }
+
     // 주간 활동 히트맵
     renderWeeklyHeatmap() {
         const container = document.getElementById('weekly-heatmap');
         if (!container) return;
 
-        const dayLabels = ['일', '월', '화', '수', '목', '금', '토'];
+        const dayFormat = new Intl.DateTimeFormat(i18n.getCurrentLanguage(), { weekday: 'short' });
         const today = new Date();
-        const todayDay = today.getDay();
 
         // 최근 7일 데이터 수집
         const weekData = [];
@@ -981,7 +992,6 @@ class DetoxTimer {
             const date = new Date(today);
             date.setDate(date.getDate() - i);
             const dateStr = date.toDateString();
-            const dayIndex = date.getDay();
 
             // 해당 날짜의 세션 수와 분 수 계산
             const daySessions = this.history.sessions.filter(s => {
@@ -991,7 +1001,7 @@ class DetoxTimer {
             const successCount = daySessions.filter(s => s.success).length;
 
             weekData.push({
-                label: dayLabels[dayIndex],
+                label: dayFormat.format(date),
                 minutes: totalMin,
                 sessions: daySessions.length,
                 success: successCount,
@@ -1007,13 +1017,13 @@ class DetoxTimer {
             return 'level-3';
         }
 
-        let html = '<div class="heatmap-title">이번 주 활동</div>';
+        let html = '<div class="heatmap-title">' + i18n.t('setup.weekTitle') + '</div>';
         html += '<div class="heatmap-grid">';
 
         weekData.forEach(day => {
             const levelClass = getLevel(day.minutes);
             const todayClass = day.isToday ? ' today' : '';
-            const display = day.minutes > 0 ? `${day.minutes}분` : '';
+            const display = day.minutes > 0 ? this.formatDuration(day.minutes) : '';
 
             html += `
                 <div class="heatmap-day">
@@ -1029,7 +1039,7 @@ class DetoxTimer {
         const weekTotal = weekData.reduce((sum, d) => sum + d.minutes, 0);
         const weekSessions = weekData.reduce((sum, d) => sum + d.sessions, 0);
         if (weekTotal > 0) {
-            html += `<div class="heatmap-streak">이번 주 ${weekSessions}회 · ${weekTotal >= 60 ? Math.floor(weekTotal / 60) + '시간 ' + (weekTotal % 60) + '분' : weekTotal + '분'} 디톡스</div>`;
+            html += `<div class="heatmap-streak">${weekSessions} ${i18n.t('time.times')} · ${this.formatDuration(weekTotal)}</div>`;
         }
 
         container.innerHTML = html;

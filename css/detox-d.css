@@ -799,3 +799,14 @@ html[data-dopabrain-theme="d"] .db-vc-btn.is-primary {
         grid-template-columns: 1fr !important;
     }
 }
+
+/* Phones: keep the start button inside the first screen */
+@media (max-width: 600px) {
+    .detox-setup-grid { display: flex; flex-direction: column; align-items: stretch; }
+    .detox-setup-left { display: contents; }
+    .detox-hero-copy { order: 1; }
+    .detox-control-card { order: 2; width: 100%; box-sizing: border-box; }
+    .detox-mint-stage { order: 3; }
+    .stats-preview { order: 4; }
+    .weekly-heatmap { order: 5; }
+}

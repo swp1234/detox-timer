@@ -32,8 +32,8 @@
     "title": "🧘 Цифровой детокс"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "Маленькие шаги каждый день дают большие перемены",
+    "title": "Вам хорошо и без телефона"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "Всего сеансов",
       "totalTime": "Всего детокса"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Посмотреть историю"
+    "timeHint": "Если вы новичок, начните с 5 минут",
+    "viewHistoryBtn": "📊 Посмотреть историю",
+    "weekTitle": "Активность за неделю"
   },
   "time": {
     "10min": "10 мин",
@@ -164,7 +165,8 @@
     "reviewTeam": "Серия цифрового благополучия DopaBrain"
   },
   "nav": {
-    "back": "Главная DopaBrain"
+    "back": "Главная DopaBrain",
+    "allTools": "Все ↗"
   },
   "curated": {
     "title": "Книги о цифровом балансе и фокусировке",

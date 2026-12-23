@@ -32,8 +32,8 @@
     "title": "🧘 Desintoxicação Digital"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "Pequenas ações diárias geram grandes mudanças",
+    "title": "Você é suficiente sem o celular"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "Total de Sessões",
       "totalTime": "Tempo Total de Desintoxicação"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Ver Histórico"
+    "timeHint": "Se é sua primeira vez, comece com 5 minutos",
+    "viewHistoryBtn": "📊 Ver Histórico",
+    "weekTitle": "Atividade desta semana"
   },
   "time": {
     "10min": "10 min",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain Bem-Estar Digital"
   },
   "nav": {
-    "back": "Início DopaBrain"
+    "back": "Início DopaBrain",
+    "allTools": "Ver tudo ↗"
   },
   "curated": {
     "title": "Livros recomendados de bem-estar digital e foco",

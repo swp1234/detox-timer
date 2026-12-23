@@ -32,8 +32,8 @@
     "title": "🧘 Détoxification Numérique"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "De petits gestes quotidiens créent de grands changements",
+    "title": "Vous vous suffisez sans téléphone"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "Sessions Totales",
       "totalTime": "Détoxification Totale"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Voir l'Historique"
+    "timeHint": "Si vous débutez, commencez par 5 minutes",
+    "viewHistoryBtn": "📊 Voir l'Historique",
+    "weekTitle": "Activité de la semaine"
   },
   "time": {
     "10min": "10 min",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain Bien-être Numérique"
   },
   "nav": {
-    "back": "Accueil DopaBrain"
+    "back": "Accueil DopaBrain",
+    "allTools": "Tout voir ↗"
   },
   "curated": {
     "title": "Livres recommandés sur la détox numérique et l’attention",

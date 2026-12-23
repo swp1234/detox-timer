@@ -32,8 +32,8 @@
     "title": "🧘 Digital Detox"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "Kleine tägliche Schritte bewirken viel",
+    "title": "Du bist auch ohne Handy genug"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "Gesamtsitzungen",
       "totalTime": "Gesamte Detox-Zeit"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Verlauf anzeigen"
+    "timeHint": "Neu hier? Beginne mit 5 Minuten",
+    "viewHistoryBtn": "📊 Verlauf anzeigen",
+    "weekTitle": "Aktivität dieser Woche"
   },
   "time": {
     "10min": "10 Min",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain Digital Wellbeing"
   },
   "nav": {
-    "back": "DopaBrain Startseite"
+    "back": "DopaBrain Startseite",
+    "allTools": "Alle Tools ↗"
   },
   "curated": {
     "title": "Empfohlene Bücher zu Digital Detox & Fokus",

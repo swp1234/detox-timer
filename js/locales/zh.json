@@ -32,8 +32,8 @@
     "title": "🧘 数字排毒"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "每天一点小行动，带来大改变",
+    "title": "没有手机，你也足够好"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "总会话数",
       "totalTime": "总排毒"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 查看历史"
+    "timeHint": "初次使用建议从5分钟开始",
+    "viewHistoryBtn": "📊 查看历史",
+    "weekTitle": "本周活动"
   },
   "time": {
     "10min": "10分钟",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain 数字身心健康系列"
   },
   "nav": {
-    "back": "DopaBrain 首页"
+    "back": "DopaBrain 首页",
+    "allTools": "全部工具 ↗"
   },
   "curated": {
     "title": "推荐数字排毒与深度专注书单",

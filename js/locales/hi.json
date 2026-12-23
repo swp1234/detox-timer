@@ -32,8 +32,8 @@
     "title": "🧘 डिजिटल डिटॉक्स"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "रोज़ के छोटे कदम बड़ा बदलाव लाते हैं",
+    "title": "फ़ोन के बिना भी आप काफ़ी हैं"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "कुल सत्र",
       "totalTime": "कुल डिटॉक्स"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 इतिहास देखें"
+    "timeHint": "नए हैं तो 5 मिनट से शुरू करें",
+    "viewHistoryBtn": "📊 इतिहास देखें",
+    "weekTitle": "इस सप्ताह की गतिविधि"
   },
   "time": {
     "10min": "10 मिनट",
@@ -164,7 +165,8 @@
     "reviewTeam": "डोपाब्रेन डिजिटल कल्याण श्रृंखला"
   },
   "nav": {
-    "back": "डोपाब्रेन होम"
+    "back": "डोपाब्रेन होम",
+    "allTools": "सभी टूल ↗"
   },
   "curated": {
     "title": "अनुशंसित डिजिटल डिटॉक्स और फोकस पुस्तकें",

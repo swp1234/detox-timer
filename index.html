@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/detox-d.css?v=20261218">
+    <link rel="stylesheet" href="css/detox-d.css?v=20261223">
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
@@ -165,7 +165,7 @@
                     </div>
                 </div>
                 <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
-                <a href="/portal/" class="detox-all-link">전체 도구 ↗</a>
+                <a href="/portal/" class="detox-all-link" data-i18n="nav.allTools">전체 도구 ↗</a>
             </div>
         </header>
 
@@ -207,7 +207,7 @@
                                 <span class="stat-label" data-i18n="setup.stats.successRate">성공률</span>
                             </div>
                             <div class="stat-item">
-                                <span class="stat-value" id="total-time">0분</span>
+                                <span class="stat-value" id="total-time">0</span>
                                 <span class="stat-label" data-i18n="setup.stats.totalTime">총 디톡스</span>
                             </div>
                         </div>
@@ -309,11 +309,11 @@
                         <div class="session-result">
                             <div class="result-item">
                                 <span class="result-label" data-i18n="complete.result.time">디톡스 시간</span>
-                                <span class="result-value" id="result-time">30분</span>
+                                <span class="result-value" id="result-time">–</span>
                             </div>
                             <div class="result-item">
                                 <span class="result-label" data-i18n="complete.result.streak">연속 성공</span>
-                                <span class="result-value" id="result-streak">1회</span>
+                                <span class="result-value" id="result-streak">–</span>
                             </div>
                         </div>
                     </div>
@@ -395,7 +395,7 @@
     </div>
 
     <script src="js/i18n.js"></script>
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=20261223"></script>
 
     <!-- Social Share Buttons CSS & JS -->
     <style>

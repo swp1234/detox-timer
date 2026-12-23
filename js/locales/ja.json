@@ -67,7 +67,8 @@
       "totalTime": "総デトックス時間"
     },
     "timeHint": "初めての方は5分から始めてみましょう",
-    "viewHistoryBtn": "📊 履歴を表示"
+    "viewHistoryBtn": "📊 履歴を表示",
+    "weekTitle": "今週のアクティビティ"
   },
   "time": {
     "10min": "10分",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain デジタルウェルビーイングシリーズ"
   },
   "nav": {
-    "back": "DopaBrain ホーム"
+    "back": "DopaBrain ホーム",
+    "allTools": "一覧 ↗"
   },
   "curated": {
     "title": "デジタルデトックス＆集中力おすすめ書籍",

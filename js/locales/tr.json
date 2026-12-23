@@ -32,8 +32,8 @@
     "title": "🧘 Dijital Detoks"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "Her gün atılan küçük adımlar büyük değişim yaratır",
+    "title": "Telefonsuz da yeterlisin"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "Toplam Oturumlar",
       "totalTime": "Toplam Detoks"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Geçmişi Görüntüle"
+    "timeHint": "Yeniyseniz 5 dakikayla başlayın",
+    "viewHistoryBtn": "📊 Geçmişi Görüntüle",
+    "weekTitle": "Bu haftaki etkinlik"
   },
   "time": {
     "10min": "10 dk",
@@ -164,7 +165,8 @@
     "reviewTeam": "DopaBrain Dijital Sağlık Serisi"
   },
   "nav": {
-    "back": "DopaBrain Ana Sayfa"
+    "back": "DopaBrain Ana Sayfa",
+    "allTools": "Tümü ↗"
   },
   "curated": {
     "title": "Önerilen Dijital Detoks ve Odaklanma Kitapları",

@@ -32,8 +32,8 @@
     "title": "🧘 Detoks Digital"
   },
   "hero": {
-    "subtitle": "Small daily actions create big changes",
-    "title": "You're enough without your phone"
+    "subtitle": "Langkah kecil setiap hari membawa perubahan besar",
+    "title": "Kamu cukup tanpa ponsel"
   },
   "history": {
     "badgeNames": {
@@ -66,8 +66,9 @@
       "totalSessions": "Total Sesi",
       "totalTime": "Total Detoks"
     },
-    "timeHint": "Start with 5 minutes if you're new",
-    "viewHistoryBtn": "📊 Lihat Riwayat"
+    "timeHint": "Jika baru mencoba, mulai dari 5 menit",
+    "viewHistoryBtn": "📊 Lihat Riwayat",
+    "weekTitle": "Aktivitas minggu ini"
   },
   "time": {
     "10min": "10 menit",
@@ -164,7 +165,8 @@
     "reviewTeam": "Seri Kebugaran Digital DopaBrain"
   },
   "nav": {
-    "back": "Beranda DopaBrain"
+    "back": "Beranda DopaBrain",
+    "allTools": "Semua ↗"
   },
   "curated": {
     "title": "Buku Rekomendasi Detoks Digital & Fokus",
