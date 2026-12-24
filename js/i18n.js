@@ -100,6 +100,7 @@ class I18n {
             const val = this.t(key);
             if (val && val !== key) {
                 element.placeholder = val;
+                element.setAttribute('aria-label', val);
             }
         });
 
