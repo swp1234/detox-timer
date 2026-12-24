@@ -542,7 +542,6 @@ class DetoxTimer {
                 this.track('curated_resource_click', {
                     app_name: 'detox-timer',
                     resource_key: link.getAttribute('data-resource-key'),
-                    result_outcome: success ? 'completed' : 'stopped',
                     cta_surface: 'curated_resources'
                 });
                 if (typeof gtag === 'function') {
@@ -644,7 +643,6 @@ class DetoxTimer {
         this.showDetoxToast(tr('share.saved', 'Story card saved (1080×1920)!'));
         this.track('save_image', {
             app_name: 'detox-timer',
-            result_outcome: this.lastSuccess ? 'completed' : 'stopped',
             save_surface: 'result_story_1080x1920'
         });
     }
